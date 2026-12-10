@@ -24,8 +24,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kwalletmanager-26.08.3.tar.xz",
-                    "sha256": "a9210a6ceef1fe273ead233ffcdd7ca9dbb1d2f79627bf1d29a5353410b67557",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kwalletmanager-26.12.0.tar.xz",
+                    "sha256": "ab0d9448c5208431171083a52d94bef1d81b926f25c81a5cdb41e782a4e4f311",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
